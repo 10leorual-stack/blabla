@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coches del Mundo</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color:white;
+    transition:0.4s;
+}
+
+body.dark{
+    background:#111;
+}
+
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    background:#ff9800;
+    color:white;
+    font-weight:bold;
+}
+
+section{
+    padding:40px 10%;
+}
+
+h2{
+    margin-bottom:20px;
+    border-left:5px solid #ff9800;
+    padding-left:10px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 25px rgba(0,0,0,0.5);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.specs{
+    font-size:0.9rem;
+    opacity:0.9;
+    margin-top:10px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    background:rgba(0,0,0,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌍 Coches del Mundo</h1>
+<p>Modelos reales e icónicos de cada continente</p>
+<button onclick="modoOscuro()">🌙 Modo Oscuro</button>
+</header>
+
+<section>
+<h2>🇪🇺 Europa</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Ferrari_488_GT3.jpg">
+<div class="card-content">
+<h3>Ferrari 488 GTB</h3>
+<p>Superdeportivo italiano con motor V8 biturbo.</p>
+<div class="specs">⚡ 670 CV | 🏎️ 0-100: 3.0s | 🇮🇹 Italia</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/BMW_G20_IMG_0160.jpg">
+<div class="card-content">
+<h3>BMW M3</h3>
+<p>Deportivo alemán que combina lujo y potencia.</p>
+<div class="specs">⚡ 510 CV | 🏎️ 0-100: 3.9s | 🇩🇪 Alemania</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Lamborghini_Aventador_LP700-4.jpg">
+<div class="card-content">
+<h3>Lamborghini Aventador</h3>
+<p>Diseño extremo con motor V12 atmosférico.</p>
+<div class="specs">⚡ 700 CV | 🏎️ 0-100: 2.9s | 🇮🇹 Italia</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>🇺🇸 América</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/2018_Ford_Mustang_GT_5.0.jpg">
+<div class="card-content">
+<h3>Ford Mustang GT</h3>
+<p>El muscle car más icónico de EE.UU.</p>
+<div class="specs">⚡ 450 CV | 🏎️ 0-100: 4.3s | 🇺🇸 EE.UU.</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/71/2019_Chevrolet_Camaro_SS.jpg">
+<div class="card-content">
+<h3>Chevrolet Camaro SS</h3>
+<p>Potencia bruta y diseño agresivo.</p>
+<div class="specs">⚡ 455 CV | 🏎️ 0-100: 4.0s | 🇺🇸 EE.UU.</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Tesla_Model_S_Plaid_IMG_0037.jpg">
+<div class="card-content">
+<h3>Tesla Model S Plaid</h3>
+<p>Uno de los eléctricos más rápidos del mundo.</p>
+<div class="specs">🔋 Eléctrico | 🏎️ 0-100: 2.1s | 🇺🇸 EE.UU.</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>🇯🇵 Asia</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/07/Toyota_Supra_Mk4.jpg">
+<div class="card-content">
+<h3>Toyota Supra MK4</h3>
+<p>Leyenda japonesa del tuning.</p>
+<div class="specs">⚡ 320 CV | 🏎️ 0-100: 4.6s | 🇯🇵 Japón</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Nissan_GT-R_2017.jpg">
+<div class="card-content">
+<h3>Nissan GT-R</h3>
+<p>Apodado "Godzilla", pura ingeniería japonesa.</p>
+<div class="specs">⚡ 570 CV | 🏎️ 0-100: 2.9s | 🇯🇵 Japón</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Hyundai_Ioniq_5.jpg">
+<div class="card-content">
+<h3>Hyundai Ioniq 5</h3>
+<p>Innovador eléctrico coreano con diseño futurista.</p>
+<div class="specs">🔋 Eléctrico | ⚡ 305 CV | 🇰🇷 Corea del Sur</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Coches del Mundo | Página mejorada
+</footer>
+
+<script>
+function modoOscuro(){
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
+
+
+
